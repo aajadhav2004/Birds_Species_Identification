@@ -1,7 +1,34 @@
-# Bird🐦 Classification Web-App using Streamlit
+# Bird Species Classification
 
-[![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)                 
-[![Python 3.6](https://img.shields.io/badge/python-3.6-blue.svg)](https://www.python.org/downloads/release/python-360/)   
+A Streamlit web application for identifying bird species using deep learning.
+
+## Setup
+
+1. Clone the repository
+```bash
+git clone <your-repository-url>
+```
+
+2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the application
+```bash
+streamlit run app.py
+```
+
+## Features
+- Bird species identification from images
+- Real-time prediction
+- User-friendly interface
+
+## Technologies Used
+- Python
+- Streamlit
+- TensorFlow
+- Keras
 
 ## [Watch Tutorial for this project](https://youtu.be/Ar6pCDWt2qs)
 <img src="https://github.com/Spidy20/Bird_Species_Classification_Streamlit/blob/master/thumb.jpg">
